@@ -27,7 +27,7 @@ import Services from "./components/Services.vue";
 import { ref, nextTick, onMounted } from "vue";
 import Experience from "./components/Experience.vue";
 import Projects from "./components/Projects.vue";
-import Certificate from "./components/certificate.vue";
+import Certificate from "./components/Certificate.vue";
 import Footer from "./components/Footer.vue";
 
 export default {
